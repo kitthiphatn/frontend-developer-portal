@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Developer Portal - พอร์ทัลนักพัฒนา</title>
+    <meta name="description" content="แพลตฟอร์มครบครันสำหรับนักพัฒนา Frontend พร้อมเอกสารและเครื่องมือที่จำเป็น">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="font-inter transition-colors duration-300">
+    <!-- Navigation -->
+    <nav class="glass-nav fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="logo-gradient w-10 h-10 rounded-xl flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                        </svg>
+                    </div>
+                    <span class="text-xl font-bold gradient-text">DevPortal</span>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link">หน้าหลัก</a>
+                    <a href="#docs" class="nav-link">เอกสาร</a>
+                    <a href="#features" class="nav-link">ฟีเจอร์</a>
+                    <a href="#tools" class="nav-link">เครื่องมือ</a>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <!-- Dark Mode Toggle -->
+                    <button id="darkModeToggle"
+                        class="glass-button p-3 rounded-xl transition-all duration-300 hover:scale-110"
+                        aria-label="Toggle dark mode">
+                        <svg id="sunIcon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z">
+                            </path>
+                        </svg>
+                        <svg id="moonIcon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z">
+                            </path>
+                        </svg>
+                    </button>
+
+                    <a href="docs.html" class="cta-button px-6 py-3 rounded-xl font-semibold">
+                        เริ่มต้นใช้งาน
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section pt-32 pb-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center space-y-8">
+                <div class="inline-block">
+                    <span class="badge-glass px-6 py-2 rounded-full text-sm font-semibold">
+                        ✨ เอกสารครบครัน พร้อมใช้งาน
+                    </span>
+                </div>
+
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+                    <span class="gradient-text">Frontend Developer</span><br>
+                    <span class="hero-text">Complete Portal</span>
+                </h1>
+
+                <p class="text-xl md:text-2xl max-w-3xl mx-auto opacity-80">
+                    แพลตฟอร์มครบครันสำหรับนักพัฒนา Frontend<br>
+                    พร้อมเอกสาร คู่มือ และเครื่องมือที่จำเป็นทั้งหมด
+                </p>
+
+                <div class="flex flex-wrap justify-center gap-4 pt-8">
+                    <button class="cta-button-large px-8 py-4 rounded-xl font-semibold text-lg">
+                        📚 เริ่มเรียนรู้เลย
+                    </button>
+                    <button class="glass-button-large px-8 py-4 rounded-xl font-semibold text-lg">
+                        🚀 ดูตัวอย่าง
+                    </button>
+                </div>
+
+                <!-- Stats -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 pt-16 max-w-4xl mx-auto">
+                    <div class="stat-card glass-card p-6 rounded-2xl">
+                        <div class="text-4xl font-bold gradient-text">4</div>
+                        <div class="text-sm opacity-70 mt-2">เอกสารหลัก</div>
+                    </div>
+                    <div class="stat-card glass-card p-6 rounded-2xl">
+                        <div class="text-4xl font-bold gradient-text">50+</div>
+                        <div class="text-sm opacity-70 mt-2">ตัวอย่างโค้ด</div>
+                    </div>
+                    <div class="stat-card glass-card p-6 rounded-2xl">
+                        <div class="text-4xl font-bold gradient-text">100%</div>
+                        <div class="text-sm opacity-70 mt-2">ฟรี</div>
+                    </div>
+                    <div class="stat-card glass-card p-6 rounded-2xl">
+                        <div class="text-4xl font-bold gradient-text">2024</div>
+                        <div class="text-sm opacity-70 mt-2">อัพเดทล่าสุด</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documents Section -->
+    <section id="docs" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    <span class="gradient-text">📖 เอกสารทั้งหมด</span>
+                </h2>
+                <p class="text-xl opacity-80">เอกสารครบครันสำหรับทุกขั้นตอนการพัฒนา</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Document Card 1 -->
+                <div class="doc-card glass-card p-8 rounded-3xl hover-lift">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="icon-gradient w-16 h-16 rounded-2xl flex items-center justify-center text-3xl">
+                            1️⃣
+                        </div>
+                        <span class="badge-glass px-4 py-1 rounded-full text-xs">Part 1</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Frontend Developer Guide</h3>
+                    <p class="opacity-80 mb-6">โครงสร้างโปรเจกต์, Design System, Form Management, Data Tables, API
+                        Integration</p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="tag-glass">🏗️ Structure</span>
+                        <span class="tag-glass">🎨 Design</span>
+                        <span class="tag-glass">📊 Data</span>
+                        <span class="tag-glass">🔌 API</span>
+                    </div>
+                    <button class="w-full cta-button py-3 rounded-xl font-semibold">
+                        อ่านเอกสาร →
+                    </button>
+                </div>
+
+                <!-- Document Card 2 -->
+                <div class="doc-card glass-card p-8 rounded-3xl hover-lift">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="icon-gradient w-16 h-16 rounded-2xl flex items-center justify-center text-3xl">
+                            2️⃣
+                        </div>
+                        <span class="badge-glass px-4 py-1 rounded-full text-xs">Part 2</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Advanced Features</h3>
+                    <p class="opacity-80 mb-6">Authentication, i18n, Accessibility, Security, Testing, Deployment</p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="tag-glass">🔐 Security</span>
+                        <span class="tag-glass">🌍 i18n</span>
+                        <span class="tag-glass">♿ A11y</span>
+                        <span class="tag-glass">🚀 Deploy</span>
+                    </div>
+                    <button class="w-full cta-button py-3 rounded-xl font-semibold">
+                        อ่านเอกสาร →
+                    </button>
+                </div>
+
+                <!-- Document Card 3 -->
+                <div class="doc-card glass-card p-8 rounded-3xl hover-lift">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="icon-gradient w-16 h-16 rounded-2xl flex items-center justify-center text-3xl">
+                            3️⃣
+                        </div>
+                        <span class="badge-glass px-4 py-1 rounded-full text-xs">Backend</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Backend API Documentation</h3>
+                    <p class="opacity-80 mb-6">API Architecture, Endpoints, WebSocket, GraphQL, Error Handling</p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="tag-glass">📡 REST</span>
+                        <span class="tag-glass">⚡ WebSocket</span>
+                        <span class="tag-glass">📊 GraphQL</span>
+                        <span class="tag-glass">❌ Errors</span>
+                    </div>
+                    <button class="w-full cta-button py-3 rounded-xl font-semibold">
+                        อ่านเอกสาร →
+                    </button>
+                </div>
+
+                <!-- Document Card 4 -->
+                <div class="doc-card glass-card p-8 rounded-3xl hover-lift">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="icon-gradient w-16 h-16 rounded-2xl flex items-center justify-center text-3xl">
+                            4️⃣
+                        </div>
+                        <span class="badge-glass px-4 py-1 rounded-full text-xs">Best Practices</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Best Practices Checklist</h3>
+                    <p class="opacity-80 mb-6">Code Quality, Performance, Security, SEO, Testing Guidelines</p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="tag-glass">✅ Checklist</span>
+                        <span class="tag-glass">⚡ Performance</span>
+                        <span class="tag-glass">🔒 Security</span>
+                        <span class="tag-glass">🔍 SEO</span>
+                    </div>
+                    <button class="w-full cta-button py-3 rounded-xl font-semibold">
+                        อ่านเอกสาร →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    <span class="gradient-text">🔥 ฟีเจอร์เด่น</span>
+                </h2>
+                <p class="text-xl opacity-80">ครอบคลุมทุกสิ่งที่คุณต้องการ</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="feature-card glass-card p-6 rounded-2xl">
+                    <div class="text-4xl mb-4">✨</div>
+                    <h3 class="text-xl font-bold mb-2">Design System</h3>
+                    <p class="opacity-80 text-sm">Component Library, Storybook, Tailwind CSS, Dark Mode</p>
+                </div>
+
+                <div class="feature-card glass-card p-6 rounded-2xl">
+                    <div class="text-4xl mb-4">🔐</div>
+                    <h3 class="text-xl font-bold mb-2">Security</h3>
+                    <p class="opacity-80 text-sm">JWT, 2FA, CSRF Protection, OWASP Compliance</p>
+                </div>
+
+                <div class="feature-card glass-card p-6 rounded-2xl">
+                    <div class="text-4xl mb-4">🌍</div>
+                    <h3 class="text-xl font-bold mb-2">i18n</h3>
+                    <p class="opacity-80 text-sm">Thai & English Support, Language Switcher</p>
+                </div>
+
+                <div class="feature-card glass-card p-6 rounded-2xl">
+                    <div class="text-4xl mb-4">♿</div>
+                    <h3 class="text-xl font-bold mb-2">Accessibility</h3>
+                    <p class="opacity-80 text-sm">WCAG 2.1 AA, Keyboard Navigation, Screen Reader</p>
+                </div>
+
+                <div class="feature-card glass-card p-6 rounded-2xl">
+                    <div class="text-4xl mb-4">📊</div>
+                    <h3 class="text-xl font-bold mb-2">Data Management</h3>
+                    <p class="opacity-80 text-sm">React Query, Zustand, Real-time Updates</p>
+                </div>
+
+                <div class="feature-card glass-card p-6 rounded-2xl">
+                    <div class="text-4xl mb-4">🧪</div>
+                    <h3 class="text-xl font-bold mb-2">Testing</h3>
+                    <p class="opacity-80 text-sm">Vitest, React Testing Library, Playwright</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tools" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="glass-card p-12 rounded-3xl">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                        <span class="gradient-text">📦 Tech Stack</span>
+                    </h2>
+                    <p class="text-xl opacity-80">เทคโนโลยีที่แนะนำ</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="tech-card p-6 rounded-2xl">
+                        <h4 class="font-bold mb-4 gradient-text">Core</h4>
+                        <ul class="space-y-2 text-sm opacity-80">
+                            <li>• React 18.2+</li>
+                            <li>• TypeScript 5.3+</li>
+                            <li>• Next.js 14+</li>
+                            <li>• Tailwind CSS 3.3+</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-card p-6 rounded-2xl">
+                        <h4 class="font-bold mb-4 gradient-text">State</h4>
+                        <ul class="space-y-2 text-sm opacity-80">
+                            <li>• Zustand 4.4+</li>
+                            <li>• Redux Toolkit 2.0+</li>
+                            <li>• TanStack Query 5+</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-card p-6 rounded-2xl">
+                        <h4 class="font-bold mb-4 gradient-text">Forms</h4>
+                        <ul class="space-y-2 text-sm opacity-80">
+                            <li>• React Hook Form 7+</li>
+                            <li>• Zod 3.22+</li>
+                            <li>• Yup Validation</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-card p-6 rounded-2xl">
+                        <h4 class="font-bold mb-4 gradient-text">Testing</h4>
+                        <ul class="space-y-2 text-sm opacity-80">
+                            <li>• Vitest 1.0+</li>
+                            <li>• React Testing Library</li>
+                            <li>• Playwright 1.40+</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass-footer py-12 px-6 mt-20">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center space-y-4">
+                <div class="flex items-center justify-center space-x-3">
+                    <div class="logo-gradient w-10 h-10 rounded-xl flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                        </svg>
+                    </div>
+                    <span class="text-xl font-bold gradient-text">DevPortal</span>
+                </div>
+                <p class="opacity-70">Frontend Developer Complete Documentation Package</p>
+                <p class="text-sm opacity-50">Created by Freelancer <strong>Kitthiphat</strong> with <strong>Antigravity
+                        AI</strong></p>
+                <p class="text-sm opacity-50">December 2025 • Version 1.0.0 • 🎉 Free for Frontend Developers 🚀</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
